@@ -6,8 +6,10 @@
     font-size: 50px;
     color: rgb(86, 244, 12);
     font-family: "Lobster Two", cursive;
-    margin: 40px;    
+    margin: 40px;  
+ 
 }
+
 #Subtitle
 {
     text-align: center;
@@ -19,7 +21,9 @@
     margin: 30px;
     border: 4px solid black;
     background-color: rgb(240, 169, 68);
+    
 }
+
 #Description
 {
     font-size: 16px;
@@ -45,6 +49,15 @@ button
     cursor: pointer;
 }
 
+button:hover
+{
+    background-color: rgb(0, 151, 221);
+    color: rgb(255, 255, 255);
+    border-color: rgb(7, 161, 102);
+    transition: 0.5s;
+    border-radius: 20px;
+}
+
 a
 {
     text-decoration: none;
@@ -63,6 +76,7 @@ a
     margin: 30px;
     color: rgb(255, 255, 255);
 }
+
 #Summary
 {
     font-size: 30px;
@@ -71,6 +85,13 @@ a
     width: 350px;
     margin: 30px;
 }
+
+#Summary:hover
+{
+    transition: 0.5s;
+    background-color: rgb(21, 91, 103);
+}
+
 #Subsubtitle
 {
     font-size: 40px;
@@ -80,33 +101,45 @@ a
     font-size: 35px;
     margin: 30px;
 }
+
 .Images
 {
-    width: 200px;
-    height: 300px;
+    width: 400px;
+    height: 400px;
 }
+
 #ClientImage
 {
-    width: 300px;
+    width: 400px;
     height: 400px;
     text-align: center;
     margin: 20px;
     background-color: violet;
 }
+
 div
 {
     width: 400px;
     height: 200px;
     text-align: center;
 }
+
 .RefLinks
 {
     font-size: 20px;
-    color: black;
+    color: rgb(255, 255, 255);
     text-decoration: underline;
-    text-decoration-color: blue;
-    background-color: rgb(251, 53, 136);
+    text-decoration-color: rgb(0, 0, 0);
+    background-color: rgb(87, 87, 194);
 }
+
+.RefLinks:hover
+{
+    color: rgb(0, 0, 0);
+    text-decoration-color: rgb(255, 255, 255);
+    transition: 0.5s;
+}
+
 #Creator
 {
     font-size: 25px;
@@ -115,10 +148,12 @@ div
     text-decoration-color: red;
     font-family: "Oleo Script", cursive;
 }
+
 hr
 {
     border: 3px solid rgba(255, 0, 0, 0.404);
 }
+
 body
 {
     background-image: 
@@ -126,4 +161,91 @@ body
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
 }
+
+/*Mobile Device*/
+
+@media (min-width: 1px) 
+{
+#Title {grid-area: 1 span 6;}
+#Summary {grid-area: 2 span 6;}
+#Subtitle {grid-area: 2 span 6;}
+#Subsubtitle {grid-area: 2 span 6;}
+#Description {grid-area: 2 span 6;}
+#Description
+    {
+    max-width: 100%;
+    max-height: 30%;
+    }
+
+img {
+    max-width: 30%;
+    max-height: 30%;
+    gap: 40px;
+    }
+button
+    {
+        max-width: 30%;
+        max-height: 30%;
+    }
+}
+
+/*Tablets*/
+
+@media (min-width: 800px) 
+{
+#Title {grid-area: 1 span 4;}
+#Summary {grid-area: 2 span 4;}
+#Subtitle {grid-area: 2 span 4;}
+#Subsubtitle {grid-area: 2 span 4;}
+#Description {grid-area: 2 span 4;}
+#Description    
+    {
+    max-width: 100%;
+    max-height: 50%;
+    }
+img {
+    max-width: 50%;
+    max-height: 50%;
+    gap: 20px;
+    }
+button
+    {
+    max-width: 50%;
+    max-height: 50%;
+    }
+
+}
+
+
+/*Laptop*/
+
+@media (min-width: 1024px) 
+{
+#Title {grid-area: 1 span 2;}
+#Summary {grid-area: 2 span 2;}
+#Subtitle {grid-area: 2 span 2;}
+#Subsubtitle {grid-area: 2 span 2;}
+#Description {grid-area: 2 span 2;}
+#Description    
+    {
+    max-width: 100%;
+    max-height: 100%;
+    }
+img {
+    max-width: 100%;
+    max-height: 100%;
+    }
+button
+    {
+    max-width: 100%;
+    max-height: 100%;
+    grid-column: span 2;
+    }
+}
+
