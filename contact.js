@@ -4,9 +4,9 @@ function ContactForm()
 let form = document.getElementById("ContactForm");
 form.innerHTML = `
 
-<input type = "text" placeholder = "Enter your full name" required>
+<input required>
 
-<input type = "email" placeholder = "Enter your email address" required>
+<input required>
 
 <select required>
         <option>Email</option>
